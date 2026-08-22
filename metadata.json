@@ -1,0 +1,8 @@
+{
+  "name": "Copy of StudyOS 95",
+  "description": "Retro Y2K Windows 95 study dashboard with weekly planner, Pomodoro timer, timetable, habits, achievements, rich notebook, and pixel gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
